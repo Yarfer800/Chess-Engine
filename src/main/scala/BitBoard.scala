@@ -1,4 +1,5 @@
-
+package chessengine
+package bitboard
 
 object BitBoard {
   def set(bb: Long, sq: Int): Long = bb | (1L << sq)

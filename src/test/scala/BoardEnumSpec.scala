@@ -1,6 +1,6 @@
 import chessengine.enums.Figure
 
-class boardEnumTest extends munit.FunSuite {
+class BoardEnumTest extends munit.FunSuite {
   test("Test enums/board.scala enums") {
   }
 }
