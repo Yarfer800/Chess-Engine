@@ -33,4 +33,7 @@ object Square:
     s"${('a' + fileOf(sq)).toChar}${('1' + rankOf(sq)).toChar}"
   def parseSquare(name: String): Int =
     square(name(0) - 'a', name(1) - '1')
+
+  def mirror(sq: Int): Int = 
+    square(fileOf(sq), 7 - rankOf(sq))
       
