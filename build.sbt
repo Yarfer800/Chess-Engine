@@ -9,4 +9,5 @@ lazy val root = project
     scalaVersion := scala3Version,
 
     libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+    libraryDependencies += "com.lihaoyi" %% "upickle" % "4.1.0"
   )
