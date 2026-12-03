@@ -3,11 +3,11 @@ package enums
 
 enum Figure(val pieceValue: Int):
   // Enum of figures and piece values
-  case King extends Figure(20000)
-  case Rook extends  Figure(500)
-  case Queen extends Figure(900)
-  case Bishop extends Figure(330)
-  case Knight extends Figure(320)
+  case King extends Figure(60000)
+  case Rook extends  Figure(479)
+  case Queen extends Figure(929)
+  case Bishop extends Figure(320)
+  case Knight extends Figure(280)
   case Pawn extends Figure(100)
 
 
